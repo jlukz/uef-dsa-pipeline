@@ -1,0 +1,10 @@
+workspaces/
+lib/*.jar
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.class
+.DS_Store
+.dsa-build/
+dsa_backup*.py
